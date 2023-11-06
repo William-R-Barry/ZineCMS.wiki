@@ -1,0 +1,5 @@
+Welcome to the ZineCMS wiki!
+
+ZineCMS is a web based application that allows the host to create a dynamically populated web application based on a structure that supports a web zine style. The web application allows for the creation of dynamic parent child related content sections comprising a combination of text and images including the possibility to create image galleries. The web application provides a publicly accessible area and a user authenticated private CMS admin area. The look and feel is based on flexibkle template system that allow the host to customize the look and feel of the web application. the The code is written in ColdFusion combined with HTML, CSS and JavaScript. The ColdFusion code is written predominantly using CFML script and occasionally using CFML tags. The code has been run successfully on Adobe ColdFusion server and Railo ColdFusion server.
+
+Although the project has been run commercially, currently the project's main purpose is to show case the developers solution design and coding skill.
